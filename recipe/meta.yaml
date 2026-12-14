@@ -3,7 +3,7 @@
 
 package:
   name: r-arules
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e8f56ff9613912dc007adb015c2c4a50efd8418930c59e289eebd01d9b70caeb
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
